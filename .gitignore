@@ -1,0 +1,7 @@
+# FOLDERS
+bin/
+build/
+root/
+
+# FILES
+OVMF.fd
